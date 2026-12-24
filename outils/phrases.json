@@ -1,0 +1,1617 @@
+[
+ {
+  "lang": "ar",
+  "file": "ar/pick.mp3",
+  "text": "اِخْتَرْ لُعْبَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/mode.mp3",
+  "text": "لاعِبٌ واحِد، أَمْ لاعِبان؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/retry.mp3",
+  "text": "حاوِلْ مَرَّةً أُخْرى"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/win.mp3",
+  "text": "أَحْسَنْت! لَقَدْ فُزْت!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/win1.mp3",
+  "text": "فازَ اللاعِبُ الأَوَّل!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/win2.mp3",
+  "text": "فازَ اللاعِبُ الثاني!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/bravo0.mp3",
+  "text": "أَحْسَنْت!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/bravo1.mp3",
+  "text": "مُمْتاز!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/bravo2.mp3",
+  "text": "رائِع!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/chooselang.mp3",
+  "text": "اِخْتَرِ اللُّغَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_letters.mp3",
+  "text": "الحُروف"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_colors.mp3",
+  "text": "الأَلْوان"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_transport.mp3",
+  "text": "وَسائِلُ النَّقْل"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_shapes.mp3",
+  "text": "الأَشْكال"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_animals.mp3",
+  "text": "الحَيَوانات"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_numbers.mp3",
+  "text": "الأَرْقام"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_fruits.mp3",
+  "text": "الفَواكِهُ وَالخُضَر"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/cat_body.mp3",
+  "text": "الجِسْم"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_0.mp3",
+  "text": "أَيْنَ اللَّوْنُ الأَحْمَر؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_1.mp3",
+  "text": "أَيْنَ اللَّوْنُ الأَزْرَق؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_2.mp3",
+  "text": "أَيْنَ اللَّوْنُ الأَخْضَر؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_3.mp3",
+  "text": "أَيْنَ اللَّوْنُ الأَصْفَر؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_4.mp3",
+  "text": "أَيْنَ اللَّوْنُ البُرْتُقالي؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_5.mp3",
+  "text": "أَيْنَ اللَّوْنُ البَنَفْسَجي؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_6.mp3",
+  "text": "أَيْنَ اللَّوْنُ الوَرْدي؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_7.mp3",
+  "text": "أَيْنَ اللَّوْنُ الأَسْوَد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_colors_8.mp3",
+  "text": "أَيْنَ اللَّوْنُ البُنِّي؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_0.mp3",
+  "text": "أَيْنَ القِطَّة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_1.mp3",
+  "text": "أَيْنَ الكَلْب؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_2.mp3",
+  "text": "أَيْنَ البَقَرَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_3.mp3",
+  "text": "أَيْنَ الحِصان؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_4.mp3",
+  "text": "أَيْنَ الخَروف؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_5.mp3",
+  "text": "أَيْنَ الدَّجاجَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_6.mp3",
+  "text": "أَيْنَ السَّمَكَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_7.mp3",
+  "text": "أَيْنَ الفيل؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_8.mp3",
+  "text": "أَيْنَ الأَسَد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_9.mp3",
+  "text": "أَيْنَ الأَرْنَب؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_10.mp3",
+  "text": "أَيْنَ العُصْفور؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_animals_11.mp3",
+  "text": "أَيْنَ القِرْد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_0.mp3",
+  "text": "أَيْنَ السَّيّارَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_1.mp3",
+  "text": "أَيْنَ الحافِلَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_2.mp3",
+  "text": "أَيْنَ الطّائِرَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_3.mp3",
+  "text": "أَيْنَ القِطار؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_4.mp3",
+  "text": "أَيْنَ الدَّرّاجَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_5.mp3",
+  "text": "أَيْنَ القارِب؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_6.mp3",
+  "text": "أَيْنَ المِرْوَحِيَّة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_7.mp3",
+  "text": "أَيْنَ الصّاروخ؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_8.mp3",
+  "text": "أَيْنَ الشّاحِنَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_0.mp3",
+  "text": "أَيْنَ الدّائِرَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_1.mp3",
+  "text": "أَيْنَ المُرَبَّع؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_2.mp3",
+  "text": "أَيْنَ المُثَلَّث؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_3.mp3",
+  "text": "أَيْنَ المُسْتَطيل؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_4.mp3",
+  "text": "أَيْنَ النَّجْمَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_shapes_5.mp3",
+  "text": "أَيْنَ القَلْب؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_0.mp3",
+  "text": "أَيْنَ الرَّقْمُ واحِد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_1.mp3",
+  "text": "أَيْنَ الرَّقْمُ اِثْنان؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_2.mp3",
+  "text": "أَيْنَ الرَّقْمُ ثَلاثَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_3.mp3",
+  "text": "أَيْنَ الرَّقْمُ أَرْبَعَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_4.mp3",
+  "text": "أَيْنَ الرَّقْمُ خَمْسَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_5.mp3",
+  "text": "أَيْنَ الرَّقْمُ سِتَّة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_6.mp3",
+  "text": "أَيْنَ الرَّقْمُ سَبْعَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_7.mp3",
+  "text": "أَيْنَ الرَّقْمُ ثَمانِيَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_8.mp3",
+  "text": "أَيْنَ الرَّقْمُ تِسْعَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_numbers_9.mp3",
+  "text": "أَيْنَ الرَّقْمُ عَشَرَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_0.mp3",
+  "text": "أَيْنَ التُّفّاحَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_1.mp3",
+  "text": "أَيْنَ المَوْزَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_2.mp3",
+  "text": "أَيْنَ البُرْتُقالَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_3.mp3",
+  "text": "أَيْنَ الفَراوْلَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_4.mp3",
+  "text": "أَيْنَ العِنَب؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_5.mp3",
+  "text": "أَيْنَ البِطّيخ؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_6.mp3",
+  "text": "أَيْنَ اللَّيْمون؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_7.mp3",
+  "text": "أَيْنَ الإِجّاصَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_8.mp3",
+  "text": "أَيْنَ الجَزَرَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_fruits_9.mp3",
+  "text": "أَيْنَ الطَّماطِم؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_0.mp3",
+  "text": "أَيْنَ العَيْن؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_1.mp3",
+  "text": "أَيْنَ الأُذُن؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_2.mp3",
+  "text": "أَيْنَ الأَنْف؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_3.mp3",
+  "text": "أَيْنَ الفَم؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_4.mp3",
+  "text": "أَيْنَ اليَد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_5.mp3",
+  "text": "أَيْنَ القَدَم؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_body_6.mp3",
+  "text": "أَيْنَ السِّنّ؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_0.mp3",
+  "text": "أَيْنَ حَرْفُ أَلِف؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_1.mp3",
+  "text": "أَيْنَ حَرْفُ باء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_2.mp3",
+  "text": "أَيْنَ حَرْفُ تاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_3.mp3",
+  "text": "أَيْنَ حَرْفُ ثاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_4.mp3",
+  "text": "أَيْنَ حَرْفُ جيم؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_5.mp3",
+  "text": "أَيْنَ حَرْفُ حاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_6.mp3",
+  "text": "أَيْنَ حَرْفُ خاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_7.mp3",
+  "text": "أَيْنَ حَرْفُ دال؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_8.mp3",
+  "text": "أَيْنَ حَرْفُ ذال؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_9.mp3",
+  "text": "أَيْنَ حَرْفُ راء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_10.mp3",
+  "text": "أَيْنَ حَرْفُ زاي؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_11.mp3",
+  "text": "أَيْنَ حَرْفُ سين؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_12.mp3",
+  "text": "أَيْنَ حَرْفُ شين؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_13.mp3",
+  "text": "أَيْنَ حَرْفُ صاد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_14.mp3",
+  "text": "أَيْنَ حَرْفُ ضاد؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_15.mp3",
+  "text": "أَيْنَ حَرْفُ طاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_16.mp3",
+  "text": "أَيْنَ حَرْفُ ظاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_17.mp3",
+  "text": "أَيْنَ حَرْفُ عَيْن؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_18.mp3",
+  "text": "أَيْنَ حَرْفُ غَيْن؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_19.mp3",
+  "text": "أَيْنَ حَرْفُ فاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_20.mp3",
+  "text": "أَيْنَ حَرْفُ قاف؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_21.mp3",
+  "text": "أَيْنَ حَرْفُ كاف؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_22.mp3",
+  "text": "أَيْنَ حَرْفُ لام؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_23.mp3",
+  "text": "أَيْنَ حَرْفُ ميم؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_24.mp3",
+  "text": "أَيْنَ حَرْفُ نون؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_25.mp3",
+  "text": "أَيْنَ حَرْفُ هاء؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_26.mp3",
+  "text": "أَيْنَ حَرْفُ واو؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_letters_27.mp3",
+  "text": "أَيْنَ حَرْفُ ياء؟"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/pick.mp3",
+  "text": "Choisis un jeu"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/mode.mp3",
+  "text": "Un joueur, ou deux joueurs ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/retry.mp3",
+  "text": "Essaie encore"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/win.mp3",
+  "text": "Bravo ! Tu as gagné !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/win1.mp3",
+  "text": "Le joueur un a gagné !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/win2.mp3",
+  "text": "Le joueur deux a gagné !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/bravo0.mp3",
+  "text": "Bravo !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/bravo1.mp3",
+  "text": "Super !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/bravo2.mp3",
+  "text": "Très bien !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/chooselang.mp3",
+  "text": "Choisis la langue"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_letters.mp3",
+  "text": "Les lettres"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_colors.mp3",
+  "text": "Les couleurs"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_transport.mp3",
+  "text": "Les moyens de transport"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_shapes.mp3",
+  "text": "Les formes"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_animals.mp3",
+  "text": "Les animaux"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_numbers.mp3",
+  "text": "Les chiffres"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_fruits.mp3",
+  "text": "Les fruits et légumes"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/cat_body.mp3",
+  "text": "Le corps"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_0.mp3",
+  "text": "Où est la couleur rouge ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_1.mp3",
+  "text": "Où est la couleur bleu ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_2.mp3",
+  "text": "Où est la couleur vert ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_3.mp3",
+  "text": "Où est la couleur jaune ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_4.mp3",
+  "text": "Où est la couleur orange ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_5.mp3",
+  "text": "Où est la couleur violet ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_6.mp3",
+  "text": "Où est la couleur rose ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_7.mp3",
+  "text": "Où est la couleur noir ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_colors_8.mp3",
+  "text": "Où est la couleur marron ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_0.mp3",
+  "text": "Où est le chat ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_1.mp3",
+  "text": "Où est le chien ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_2.mp3",
+  "text": "Où est la vache ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_3.mp3",
+  "text": "Où est le cheval ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_4.mp3",
+  "text": "Où est le mouton ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_5.mp3",
+  "text": "Où est la poule ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_6.mp3",
+  "text": "Où est le poisson ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_7.mp3",
+  "text": "Où est l'éléphant ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_8.mp3",
+  "text": "Où est le lion ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_9.mp3",
+  "text": "Où est le lapin ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_10.mp3",
+  "text": "Où est l'oiseau ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_animals_11.mp3",
+  "text": "Où est le singe ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_0.mp3",
+  "text": "Où est la voiture ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_1.mp3",
+  "text": "Où est le bus ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_2.mp3",
+  "text": "Où est l'avion ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_3.mp3",
+  "text": "Où est le train ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_4.mp3",
+  "text": "Où est le vélo ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_5.mp3",
+  "text": "Où est le bateau ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_6.mp3",
+  "text": "Où est l'hélicoptère ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_7.mp3",
+  "text": "Où est la fusée ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_8.mp3",
+  "text": "Où est le camion ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_0.mp3",
+  "text": "Où est le cercle ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_1.mp3",
+  "text": "Où est le carré ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_2.mp3",
+  "text": "Où est le triangle ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_3.mp3",
+  "text": "Où est le rectangle ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_4.mp3",
+  "text": "Où est l'étoile ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_shapes_5.mp3",
+  "text": "Où est le cœur ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_0.mp3",
+  "text": "Où est le chiffre un ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_1.mp3",
+  "text": "Où est le chiffre deux ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_2.mp3",
+  "text": "Où est le chiffre trois ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_3.mp3",
+  "text": "Où est le chiffre quatre ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_4.mp3",
+  "text": "Où est le chiffre cinq ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_5.mp3",
+  "text": "Où est le chiffre six ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_6.mp3",
+  "text": "Où est le chiffre sept ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_7.mp3",
+  "text": "Où est le chiffre huit ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_8.mp3",
+  "text": "Où est le chiffre neuf ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_numbers_9.mp3",
+  "text": "Où est le chiffre dix ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_0.mp3",
+  "text": "Où est la pomme ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_1.mp3",
+  "text": "Où est la banane ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_2.mp3",
+  "text": "Où est l'orange ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_3.mp3",
+  "text": "Où est la fraise ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_4.mp3",
+  "text": "Où est le raisin ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_5.mp3",
+  "text": "Où est la pastèque ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_6.mp3",
+  "text": "Où est le citron ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_7.mp3",
+  "text": "Où est la poire ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_8.mp3",
+  "text": "Où est la carotte ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_fruits_9.mp3",
+  "text": "Où est la tomate ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_0.mp3",
+  "text": "Où est l'œil ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_1.mp3",
+  "text": "Où est l'oreille ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_2.mp3",
+  "text": "Où est le nez ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_3.mp3",
+  "text": "Où est la bouche ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_4.mp3",
+  "text": "Où est la main ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_5.mp3",
+  "text": "Où est le pied ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_body_6.mp3",
+  "text": "Où est la dent ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_0.mp3",
+  "text": "Où est la lettre A ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_1.mp3",
+  "text": "Où est la lettre B ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_2.mp3",
+  "text": "Où est la lettre C ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_3.mp3",
+  "text": "Où est la lettre D ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_4.mp3",
+  "text": "Où est la lettre E ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_5.mp3",
+  "text": "Où est la lettre F ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_6.mp3",
+  "text": "Où est la lettre G ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_7.mp3",
+  "text": "Où est la lettre H ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_8.mp3",
+  "text": "Où est la lettre I ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_9.mp3",
+  "text": "Où est la lettre J ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_10.mp3",
+  "text": "Où est la lettre K ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_11.mp3",
+  "text": "Où est la lettre L ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_12.mp3",
+  "text": "Où est la lettre M ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_13.mp3",
+  "text": "Où est la lettre N ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_14.mp3",
+  "text": "Où est la lettre O ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_15.mp3",
+  "text": "Où est la lettre P ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_16.mp3",
+  "text": "Où est la lettre Q ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_17.mp3",
+  "text": "Où est la lettre R ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_18.mp3",
+  "text": "Où est la lettre S ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_19.mp3",
+  "text": "Où est la lettre T ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_20.mp3",
+  "text": "Où est la lettre U ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_21.mp3",
+  "text": "Où est la lettre V ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_22.mp3",
+  "text": "Où est la lettre W ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_23.mp3",
+  "text": "Où est la lettre X ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_24.mp3",
+  "text": "Où est la lettre Y ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_letters_25.mp3",
+  "text": "Où est la lettre Z ?"
+ },
+ {
+  "lang": "en",
+  "file": "en/pick.mp3",
+  "text": "Choose a game"
+ },
+ {
+  "lang": "en",
+  "file": "en/mode.mp3",
+  "text": "One player, or two players?"
+ },
+ {
+  "lang": "en",
+  "file": "en/retry.mp3",
+  "text": "Try again"
+ },
+ {
+  "lang": "en",
+  "file": "en/win.mp3",
+  "text": "Well done! You win!"
+ },
+ {
+  "lang": "en",
+  "file": "en/win1.mp3",
+  "text": "Player one wins!"
+ },
+ {
+  "lang": "en",
+  "file": "en/win2.mp3",
+  "text": "Player two wins!"
+ },
+ {
+  "lang": "en",
+  "file": "en/bravo0.mp3",
+  "text": "Well done!"
+ },
+ {
+  "lang": "en",
+  "file": "en/bravo1.mp3",
+  "text": "Great job!"
+ },
+ {
+  "lang": "en",
+  "file": "en/bravo2.mp3",
+  "text": "Very good!"
+ },
+ {
+  "lang": "en",
+  "file": "en/chooselang.mp3",
+  "text": "Choose the language"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_letters.mp3",
+  "text": "Letters"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_colors.mp3",
+  "text": "Colors"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_transport.mp3",
+  "text": "Transport"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_shapes.mp3",
+  "text": "Shapes"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_animals.mp3",
+  "text": "Animals"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_numbers.mp3",
+  "text": "Numbers"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_fruits.mp3",
+  "text": "Fruits and vegetables"
+ },
+ {
+  "lang": "en",
+  "file": "en/cat_body.mp3",
+  "text": "The body"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_0.mp3",
+  "text": "Where is the color red?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_1.mp3",
+  "text": "Where is the color blue?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_2.mp3",
+  "text": "Where is the color green?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_3.mp3",
+  "text": "Where is the color yellow?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_4.mp3",
+  "text": "Where is the color orange?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_5.mp3",
+  "text": "Where is the color purple?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_6.mp3",
+  "text": "Where is the color pink?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_7.mp3",
+  "text": "Where is the color black?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_colors_8.mp3",
+  "text": "Where is the color brown?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_0.mp3",
+  "text": "Where is the cat?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_1.mp3",
+  "text": "Where is the dog?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_2.mp3",
+  "text": "Where is the cow?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_3.mp3",
+  "text": "Where is the horse?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_4.mp3",
+  "text": "Where is the sheep?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_5.mp3",
+  "text": "Where is the chicken?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_6.mp3",
+  "text": "Where is the fish?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_7.mp3",
+  "text": "Where is the elephant?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_8.mp3",
+  "text": "Where is the lion?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_9.mp3",
+  "text": "Where is the rabbit?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_10.mp3",
+  "text": "Where is the bird?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_animals_11.mp3",
+  "text": "Where is the monkey?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_0.mp3",
+  "text": "Where is the car?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_1.mp3",
+  "text": "Where is the bus?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_2.mp3",
+  "text": "Where is the airplane?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_3.mp3",
+  "text": "Where is the train?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_4.mp3",
+  "text": "Where is the bicycle?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_5.mp3",
+  "text": "Where is the boat?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_6.mp3",
+  "text": "Where is the helicopter?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_7.mp3",
+  "text": "Where is the rocket?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_8.mp3",
+  "text": "Where is the truck?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_0.mp3",
+  "text": "Where is the circle?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_1.mp3",
+  "text": "Where is the square?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_2.mp3",
+  "text": "Where is the triangle?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_3.mp3",
+  "text": "Where is the rectangle?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_4.mp3",
+  "text": "Where is the star?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_shapes_5.mp3",
+  "text": "Where is the heart?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_0.mp3",
+  "text": "Where is the number one?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_1.mp3",
+  "text": "Where is the number two?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_2.mp3",
+  "text": "Where is the number three?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_3.mp3",
+  "text": "Where is the number four?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_4.mp3",
+  "text": "Where is the number five?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_5.mp3",
+  "text": "Where is the number six?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_6.mp3",
+  "text": "Where is the number seven?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_7.mp3",
+  "text": "Where is the number eight?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_8.mp3",
+  "text": "Where is the number nine?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_numbers_9.mp3",
+  "text": "Where is the number ten?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_0.mp3",
+  "text": "Where is the apple?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_1.mp3",
+  "text": "Where is the banana?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_2.mp3",
+  "text": "Where is the orange?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_3.mp3",
+  "text": "Where is the strawberry?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_4.mp3",
+  "text": "Where is the grapes?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_5.mp3",
+  "text": "Where is the watermelon?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_6.mp3",
+  "text": "Where is the lemon?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_7.mp3",
+  "text": "Where is the pear?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_8.mp3",
+  "text": "Where is the carrot?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_fruits_9.mp3",
+  "text": "Where is the tomato?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_0.mp3",
+  "text": "Where is the eye?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_1.mp3",
+  "text": "Where is the ear?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_2.mp3",
+  "text": "Where is the nose?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_3.mp3",
+  "text": "Where is the mouth?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_4.mp3",
+  "text": "Where is the hand?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_5.mp3",
+  "text": "Where is the foot?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_body_6.mp3",
+  "text": "Where is the tooth?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_0.mp3",
+  "text": "Where is the letter A?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_1.mp3",
+  "text": "Where is the letter B?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_2.mp3",
+  "text": "Where is the letter C?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_3.mp3",
+  "text": "Where is the letter D?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_4.mp3",
+  "text": "Where is the letter E?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_5.mp3",
+  "text": "Where is the letter F?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_6.mp3",
+  "text": "Where is the letter G?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_7.mp3",
+  "text": "Where is the letter H?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_8.mp3",
+  "text": "Where is the letter I?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_9.mp3",
+  "text": "Where is the letter J?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_10.mp3",
+  "text": "Where is the letter K?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_11.mp3",
+  "text": "Where is the letter L?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_12.mp3",
+  "text": "Where is the letter M?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_13.mp3",
+  "text": "Where is the letter N?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_14.mp3",
+  "text": "Where is the letter O?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_15.mp3",
+  "text": "Where is the letter P?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_16.mp3",
+  "text": "Where is the letter Q?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_17.mp3",
+  "text": "Where is the letter R?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_18.mp3",
+  "text": "Where is the letter S?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_19.mp3",
+  "text": "Where is the letter T?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_20.mp3",
+  "text": "Where is the letter U?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_21.mp3",
+  "text": "Where is the letter V?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_22.mp3",
+  "text": "Where is the letter W?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_23.mp3",
+  "text": "Where is the letter X?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_24.mp3",
+  "text": "Where is the letter Y?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_letters_25.mp3",
+  "text": "Where is the letter Z?"
+ }
+]
