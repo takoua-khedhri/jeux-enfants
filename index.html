@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Jeux des petits</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; }
+  html, body { margin: 0; height: 100%; overflow: hidden; font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: linear-gradient(160deg, #8ee3f5, #c9b6ff 55%, #ffd1e8); color: #2b2350; }
+  .screen { position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 3vh; padding: 3vmin; text-align: center; }
+  .screen.on { display: flex; }
+  h1 { font-size: 7vmin; margin: 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 3vmin; justify-content: center; align-items: center; }
+  button { font: inherit; color: inherit; border: none; cursor: pointer; }
+  .big { background: #fff; border-radius: 5vmin; padding: 3vmin; min-width: 26vmin; min-height: 26vmin;
+    box-shadow: 0 1.2vmin 0 rgba(43,35,80,.25); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1vmin;
+    font-size: 4.5vmin; font-weight: 700; transition: transform .1s; }
+  .big:active { transform: translateY(.8vmin) scale(.97); }
+  .big .ico { font-size: 13vmin; line-height: 1; }
+  .round { width: 13vmin; height: 13vmin; border-radius: 50%; background: #fff; font-size: 7vmin; box-shadow: 0 .8vmin 0 rgba(43,35,80,.25); }
+  .round:active { transform: translateY(.5vmin); }
+  .corner { position: fixed; top: 2vmin; left: 2vmin; z-index: 5; }
+  .corner2 { position: fixed; top: 2vmin; right: 2vmin; z-index: 5; }
+  #cats .big { min-width: 22vmin; min-height: 22vmin; font-size: 3.6vmin; padding: 2vmin; }
+  #cats .big .ico { font-size: 10vmin; }
+  #start .big { min-width: 44vmin; min-height: 44vmin; background: #ffe45c; }
+  #start .ico { font-size: 24vmin; }
+  .warn { font-size: 3vmin; background: #fff3cd; padding: 1.5vmin 3vmin; border-radius: 3vmin; max-width: 90vw; display: none; }
+
+  /* --- jeu --- */
+  #game { padding: 0; gap: 0; flex-direction: column; }
+  #game.land { flex-direction: row; }
+  .panel { flex: 1; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2vmin; padding: 2vmin; min-width: 0; min-height: 0; }
+  .panel.p1 { background: rgba(255,255,255,.25); }
+  .panel.p2 { background: rgba(255,214,102,.45); }
+  #game.two:not(.land) .panel.p2 { transform: rotate(180deg); }
+  .stars { font-size: 6vmin; height: 8vmin; letter-spacing: .5vmin; }
+  .choices { display: flex; gap: 3vmin; justify-content: center; align-items: center; flex-wrap: wrap; }
+  .tile { background: #fff; border-radius: 5vmin; width: 27vmin; height: 27vmin; font-size: 17vmin; line-height: 1;
+    display: flex; align-items: center; justify-content: center; box-shadow: 0 1.2vmin 0 rgba(43,35,80,.25); font-weight: 800; }
+  #game.two .tile { width: 22vmin; height: 22vmin; font-size: 13vmin; }
+  .tile svg { width: 72%; height: 72%; }
+  .tile .dot { width: 74%; height: 74%; border-radius: 50%; border: .6vmin solid rgba(0,0,0,.15); }
+  .tile.bad { animation: shake .4s; opacity: .35; }
+  .tile.good { animation: pop .7s; background: #b9f6ca; }
+  @keyframes shake { 20%{transform:translateX(-2vmin)} 40%{transform:translateX(2vmin)} 60%{transform:translateX(-1.5vmin)} 80%{transform:translateX(1.5vmin)} }
+  @keyframes pop { 30%{transform:scale(1.25) rotate(-6deg)} 60%{transform:scale(1.1) rotate(6deg)} }
+  .bar { display: flex; gap: 3vmin; align-items: center; justify-content: center; padding: 1vmin; flex: none; }
+  #game.land .bar { flex-direction: column; }
+  .bar .round { width: 11vmin; height: 11vmin; font-size: 6vmin; }
+  #speakBtn { background: #ffe45c; }
+  #win .ico { font-size: 30vmin; animation: pop 1s infinite; }
+</style>
+</head>
+<body>
+
+<!-- 1. Démarrer (nécessaire pour autoriser le son) -->
+<div class="screen on" id="start">
+  <button class="big" id="startBtn"><span class="ico">▶️</span></button>
+</div>
+
+<!-- 2. Langue (choisie par l'adulte) -->
+<div class="screen" id="lang">
+  <button class="round corner2" id="langSpeak">🔊</button>
+  <h1>🌍</h1>
+  <div class="row">
+    <button class="big" data-lang="ar"><span class="ico">🇹🇳</span><span>العربية</span></button>
+    <button class="big" data-lang="fr"><span class="ico">🇫🇷</span><span>Français</span></button>
+    <button class="big" data-lang="en"><span class="ico">🇬🇧</span><span>English</span></button>
+  </div>
+</div>
+
+<!-- 3. Choix du jeu -->
+<div class="screen" id="menu">
+  <button class="round corner" data-go="lang">🌍</button>
+  <div class="row" id="cats"></div>
+</div>
+
+<!-- 4. 1 ou 2 joueurs -->
+<div class="screen" id="mode">
+  <button class="round corner" data-go="menu">⬅️</button>
+  <div class="row">
+    <button class="big" data-players="1"><span class="ico">🧒</span><span>1</span></button>
+    <button class="big" data-players="2"><span class="ico">🧒🧒</span><span>2</span></button>
+  </div>
+</div>
+
+<!-- 5. Jeu -->
+<div class="screen" id="game"></div>
+
+<!-- 6. Bravo -->
+<div class="screen" id="win">
+  <div class="ico" id="winIco">🏆</div>
+  <div class="stars" id="winStars"></div>
+  <div class="row">
+    <button class="round" id="again">🔁</button>
+    <button class="round" data-go="menu">🏠</button>
+  </div>
+</div>
+
+<script>
+// ---------- Données ----------
+const LANGS = { ar: "ar-SA", fr: "fr-FR", en: "en-US" };
+
+const T = {
+  fr: { pick: "Choisis un jeu", mode: "Un joueur, ou deux joueurs ?", bravo: ["Bravo !", "Super !", "Très bien !"], retry: "Essaie encore", win: "Bravo ! Tu as gagné !",
+        win1: "Le joueur un a gagné !", win2: "Le joueur deux a gagné !",
+        q: { letters: "Où est la lettre {x} ?", colors: "Où est la couleur {x} ?", numbers: "Où est le chiffre {x} ?", def: "Où est {x} ?" },
+        cats: { letters: "Les lettres", colors: "Les couleurs", transport: "Les moyens de transport", shapes: "Les formes", animals: "Les animaux", numbers: "Les chiffres", fruits: "Les fruits et légumes", body: "Le corps" } },
+  en: { pick: "Choose a game", mode: "One player, or two players?", bravo: ["Well done!", "Great job!", "Very good!"], retry: "Try again", win: "Well done! You win!",
+        win1: "Player one wins!", win2: "Player two wins!",
+        q: { letters: "Where is the letter {x}?", colors: "Where is the color {x}?", numbers: "Where is the number {x}?", def: "Where is {x}?" },
+        cats: { letters: "Letters", colors: "Colors", transport: "Transport", shapes: "Shapes", animals: "Animals", numbers: "Numbers", fruits: "Fruits and vegetables", body: "The body" } },
+  ar: { pick: "اِخْتَرْ لُعْبَة", mode: "لاعِبٌ واحِد، أَمْ لاعِبان؟", bravo: ["أَحْسَنْت!", "مُمْتاز!", "رائِع!"], retry: "حاوِلْ مَرَّةً أُخْرى", win: "أَحْسَنْت! لَقَدْ فُزْت!",
+        win1: "فازَ اللاعِبُ الأَوَّل!", win2: "فازَ اللاعِبُ الثاني!",
+        q: { letters: "أَيْنَ حَرْفُ {x}؟", colors: "أَيْنَ اللَّوْنُ {x}؟", numbers: "أَيْنَ الرَّقْمُ {x}؟", def: "أَيْنَ {x}؟" },
+        cats: { letters: "الحُروف", colors: "الأَلْوان", transport: "وَسائِلُ النَّقْل", shapes: "الأَشْكال", animals: "الحَيَوانات", numbers: "الأَرْقام", fruits: "الفَواكِهُ وَالخُضَر", body: "الجِسْم" } }
+};
+
+const shape = inner => `<svg viewBox="0 0 100 100">${inner}</svg>`;
+const DATA = {
+  colors: [
+    { c: "#e53935", fr: "rouge", en: "red", ar: "الأَحْمَر" },
+    { c: "#1e88e5", fr: "bleu", en: "blue", ar: "الأَزْرَق" },
+    { c: "#43a047", fr: "vert", en: "green", ar: "الأَخْضَر" },
+    { c: "#fdd835", fr: "jaune", en: "yellow", ar: "الأَصْفَر" },
+    { c: "#fb8c00", fr: "orange", en: "orange", ar: "البُرْتُقالي" },
+    { c: "#8e24aa", fr: "violet", en: "purple", ar: "البَنَفْسَجي" },
+    { c: "#f48fb1", fr: "rose", en: "pink", ar: "الوَرْدي" },
+    { c: "#212121", fr: "noir", en: "black", ar: "الأَسْوَد" },
+    { c: "#6d4c41", fr: "marron", en: "brown", ar: "البُنِّي" }
+  ],
+  animals: [
+    { e: "🐱", fr: "le chat", en: "the cat", ar: "القِطَّة" },
+    { e: "🐶", fr: "le chien", en: "the dog", ar: "الكَلْب" },
+    { e: "🐮", fr: "la vache", en: "the cow", ar: "البَقَرَة" },
+    { e: "🐴", fr: "le cheval", en: "the horse", ar: "الحِصان" },
+    { e: "🐑", fr: "le mouton", en: "the sheep", ar: "الخَروف" },
+    { e: "🐔", fr: "la poule", en: "the chicken", ar: "الدَّجاجَة" },
+    { e: "🐟", fr: "le poisson", en: "the fish", ar: "السَّمَكَة" },
+    { e: "🐘", fr: "l'éléphant", en: "the elephant", ar: "الفيل" },
+    { e: "🦁", fr: "le lion", en: "the lion", ar: "الأَسَد" },
+    { e: "🐰", fr: "le lapin", en: "the rabbit", ar: "الأَرْنَب" },
+    { e: "🐦", fr: "l'oiseau", en: "the bird", ar: "العُصْفور" },
+    { e: "🐒", fr: "le singe", en: "the monkey", ar: "القِرْد" }
+  ],
+  transport: [
+    { e: "🚗", fr: "la voiture", en: "the car", ar: "السَّيّارَة" },
+    { e: "🚌", fr: "le bus", en: "the bus", ar: "الحافِلَة" },
+    { e: "✈️", fr: "l'avion", en: "the airplane", ar: "الطّائِرَة" },
+    { e: "🚂", fr: "le train", en: "the train", ar: "القِطار" },
+    { e: "🚲", fr: "le vélo", en: "the bicycle", ar: "الدَّرّاجَة" },
+    { e: "⛵", fr: "le bateau", en: "the boat", ar: "القارِب" },
+    { e: "🚁", fr: "l'hélicoptère", en: "the helicopter", ar: "المِرْوَحِيَّة" },
+    { e: "🚀", fr: "la fusée", en: "the rocket", ar: "الصّاروخ" },
+    { e: "🚚", fr: "le camion", en: "the truck", ar: "الشّاحِنَة" }
+  ],
+  shapes: [
+    { h: shape('<circle cx="50" cy="50" r="45" fill="#e53935"/>'), fr: "le cercle", en: "the circle", ar: "الدّائِرَة" },
+    { h: shape('<rect x="8" y="8" width="84" height="84" fill="#1e88e5"/>'), fr: "le carré", en: "the square", ar: "المُرَبَّع" },
+    { h: shape('<polygon points="50,6 95,92 5,92" fill="#43a047"/>'), fr: "le triangle", en: "the triangle", ar: "المُثَلَّث" },
+    { h: shape('<rect x="2" y="26" width="96" height="48" fill="#fb8c00"/>'), fr: "le rectangle", en: "the rectangle", ar: "المُسْتَطيل" },
+    { h: shape('<polygon points="50,4 61,38 97,38 68,59 79,94 50,73 21,94 32,59 3,38 39,38" fill="#fdd835"/>'), fr: "l'étoile", en: "the star", ar: "النَّجْمَة" },
+    { h: shape('<path d="M50 90 C10 60 2 38 14 22 C26 8 44 12 50 28 C56 12 74 8 86 22 C98 38 90 60 50 90Z" fill="#ec407a"/>'), fr: "le cœur", en: "the heart", ar: "القَلْب" }
+  ],
+  numbers: [["un","one","واحِد"],["deux","two","اِثْنان"],["trois","three","ثَلاثَة"],["quatre","four","أَرْبَعَة"],["cinq","five","خَمْسَة"],["six","six","سِتَّة"],["sept","seven","سَبْعَة"],["huit","eight","ثَمانِيَة"],["neuf","nine","تِسْعَة"],["dix","ten","عَشَرَة"]]
+    .map(([fr, en, ar], i) => ({ t: String(i + 1), fr, en, ar })),
+  fruits: [
+    { e: "🍎", fr: "la pomme", en: "the apple", ar: "التُّفّاحَة" },
+    { e: "🍌", fr: "la banane", en: "the banana", ar: "المَوْزَة" },
+    { e: "🍊", fr: "l'orange", en: "the orange", ar: "البُرْتُقالَة" },
+    { e: "🍓", fr: "la fraise", en: "the strawberry", ar: "الفَراوْلَة" },
+    { e: "🍇", fr: "le raisin", en: "the grapes", ar: "العِنَب" },
+    { e: "🍉", fr: "la pastèque", en: "the watermelon", ar: "البِطّيخ" },
+    { e: "🍋", fr: "le citron", en: "the lemon", ar: "اللَّيْمون" },
+    { e: "🍐", fr: "la poire", en: "the pear", ar: "الإِجّاصَة" },
+    { e: "🥕", fr: "la carotte", en: "the carrot", ar: "الجَزَرَة" },
+    { e: "🍅", fr: "la tomate", en: "the tomato", ar: "الطَّماطِم" }
+  ],
+  body: [
+    { e: "👁️", fr: "l'œil", en: "the eye", ar: "العَيْن" },
+    { e: "👂", fr: "l'oreille", en: "the ear", ar: "الأُذُن" },
+    { e: "👃", fr: "le nez", en: "the nose", ar: "الأَنْف" },
+    { e: "👄", fr: "la bouche", en: "the mouth", ar: "الفَم" },
+    { e: "✋", fr: "la main", en: "the hand", ar: "اليَد" },
+    { e: "🦶", fr: "le pied", en: "the foot", ar: "القَدَم" },
+    { e: "🦷", fr: "la dent", en: "the tooth", ar: "السِّنّ" }
+  ],
+  lettersLatin: "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(l => ({ t: l, fr: l, en: l })),
+  lettersAr: [["ا","أَلِف"],["ب","باء"],["ت","تاء"],["ث","ثاء"],["ج","جيم"],["ح","حاء"],["خ","خاء"],["د","دال"],["ذ","ذال"],["ر","راء"],["ز","زاي"],["س","سين"],["ش","شين"],["ص","صاد"],["ض","ضاد"],["ط","طاء"],["ظ","ظاء"],["ع","عَيْن"],["غ","غَيْن"],["ف","فاء"],["ق","قاف"],["ك","كاف"],["ل","لام"],["م","ميم"],["ن","نون"],["ه","هاء"],["و","واو"],["ي","ياء"]]
+    .map(([t, n]) => ({ t, ar: n }))
+};
+const CATS = [["letters","🔤"],["colors","🎨"],["transport","🚗"],["shapes","🔺"],["animals","🐶"],["numbers","🔢"],["fruits","🍎"],["body","✋"]];
+const TILE_COLORS = ["#e53935","#1e88e5","#43a047","#fb8c00","#8e24aa"];
+
+// ---------- État ----------
+let lang = "fr", cat = "animals", players = 1;
+let gameId = 0, scores = [0, 0], target = null, locked = false, lastTarget = null, lastKey = "";
+const GOAL = { 1: 6, 2: 4 };
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const rnd = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// ---------- Son (fichiers audio enregistrés) ----------
+const player = new Audio(); let queue = [];
+function playNext() {
+  if (!queue.length) return;
+  player.src = "audio/" + queue.shift() + ".mp3";
+  player.play().catch(() => {});
+}
+player.onended = playNext; player.onerror = playNext;
+function stopSound() { queue = []; player.pause(); }
+// say("pick") ou say(["retry", "q_colors_0"]) ; une clé avec "/" précise déjà la langue
+function say(keys) {
+  queue = [].concat(keys).map(k => k.includes("/") ? k : lang + "/" + k);
+  player.pause(); playNext();
+}
+let actx;
+function beep(freqs, dur = 0.14, type = "sine") {
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    freqs.forEach((f, i) => {
+      const o = actx.createOscillator(), g = actx.createGain(), t = actx.currentTime + i * dur;
+      o.type = type; o.frequency.value = f; o.connect(g); g.connect(actx.destination);
+      g.gain.setValueAtTime(0.22, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+      o.start(t); o.stop(t + dur);
+    });
+  } catch (e) {}
+}
+
+// ---------- Navigation ----------
+function show(id) {
+  $$(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+  if (id === "lang") sayLangPrompt();
+  if (id === "menu") say("pick");
+  if (id === "mode") say("mode");
+}
+function sayLangPrompt() {
+  say(["ar/chooselang", "fr/chooselang", "en/chooselang"]);
+}
+
+$("#startBtn").onclick = () => { beep([523, 784]); show("lang"); };
+$("#langSpeak").onclick = sayLangPrompt;
+$$("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go));
+$$("[data-lang]").forEach(b => b.onclick = () => {
+  lang = b.dataset.lang;
+  document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  buildMenu(); show("menu");
+});
+function buildMenu() {
+  $("#cats").innerHTML = "";
+  CATS.forEach(([k, ico]) => {
+    const b = document.createElement("button"); b.className = "big";
+    b.innerHTML = `<span class="ico">${ico}</span><span>${T[lang].cats[k]}</span>`;
+    b.onclick = () => { cat = k; say("cat_" + k); setTimeout(() => show("mode"), 1300); };
+    $("#cats").appendChild(b);
+  });
+}
+$$("[data-players]").forEach(b => b.onclick = () => { players = +b.dataset.players; startGame(); });
+$("#again").onclick = startGame;
+
+// ---------- Jeu ----------
+function items() {
+  if (cat === "letters") return lang === "ar" ? DATA.lettersAr : DATA.lettersLatin;
+  return DATA[cat];
+}
+function tileHTML(it, i) {
+  if (cat === "colors") return `<div class="dot" style="background:${it.c}"></div>`;
+  if (cat === "shapes") return it.h;
+  if (cat === "letters" || cat === "numbers") return `<span style="color:${TILE_COLORS[i % TILE_COLORS.length]}">${it.t}</span>`;
+  return it.e;
+}
+function layout() { $("#game").classList.toggle("land", innerWidth > innerHeight); }
+addEventListener("resize", layout);
+
+function startGame() {
+  gameId++; scores = [0, 0]; lastTarget = null;
+  const g = $("#game");
+  g.className = "screen" + (players === 2 ? " two" : "");
+  const panel = n => `<div class="panel p${n}" data-p="${n}"><div class="stars"></div><div class="choices"></div></div>`;
+  const bar = `<div class="bar"><button class="round" id="homeBtn">🏠</button><button class="round" id="speakBtn">🔊</button></div>`;
+  g.innerHTML = players === 2 ? panel(2) + bar + panel(1) : bar + panel(1);
+  $("#homeBtn").onclick = () => { gameId++; stopSound(); show("menu"); };
+  $("#speakBtn").onclick = () => say(lastKey);
+  layout(); show("game"); nextRound();
+}
+
+function nextRound() {
+  locked = false;
+  const pool = items();
+  do { target = rnd(pool); } while (target === lastTarget);
+  lastTarget = target;
+  const others = shuffle(pool.filter(x => x !== target)).slice(0, 2);
+  $$(".panel").forEach(p => {
+    const n = +p.dataset.p;
+    p.querySelector(".stars").textContent = "⭐".repeat(scores[n - 1]);
+    const box = p.querySelector(".choices"); box.innerHTML = "";
+    shuffle([target, ...others]).forEach((it, i) => {
+      const b = document.createElement("button"); b.className = "tile";
+      b.innerHTML = tileHTML(it, i);
+      b.onclick = () => pick(b, it, n);
+      box.appendChild(b);
+    });
+  });
+  lastKey = "q_" + cat + "_" + pool.indexOf(target);
+  say(lastKey);
+}
+
+function pick(btn, it, n) {
+  if (locked || btn.classList.contains("bad")) return;
+  if (it !== target) {
+    btn.classList.add("bad"); beep([220, 160], 0.18, "square");
+    say(["retry", lastKey]);
+    return;
+  }
+  const id = gameId; const later = (f, ms) => setTimeout(() => { if (id === gameId) f(); }, ms);
+  locked = true; btn.classList.add("good"); beep([523, 659, 784, 1047]);
+  scores[n - 1]++;
+  btn.closest(".panel").querySelector(".stars").textContent = "⭐".repeat(scores[n - 1]);
+  if (scores[n - 1] >= GOAL[players]) return later(() => win(n), 1100);
+  say("bravo" + Math.floor(Math.random() * 3));
+  later(nextRound, 1800);
+}
+
+function win(n) {
+  $("#winIco").textContent = players === 2 ? (n === 1 ? "🏆 1️⃣" : "🏆 2️⃣") : "🏆";
+  $("#winIco").style.fontSize = players === 2 ? "20vmin" : "";
+  $("#winStars").textContent = "⭐".repeat(scores[n - 1]);
+  show("win"); beep([523, 659, 784, 1047, 1319], 0.16);
+  say(players === 2 ? "win" + n : "win");
+}
+</script>
+</body>
+</html>
