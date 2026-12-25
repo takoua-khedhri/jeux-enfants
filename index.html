@@ -47,6 +47,24 @@
   .tile.good { animation: pop .7s; background: #b9f6ca; }
   @keyframes shake { 20%{transform:translateX(-2vmin)} 40%{transform:translateX(2vmin)} 60%{transform:translateX(-1.5vmin)} 80%{transform:translateX(1.5vmin)} }
   @keyframes pop { 30%{transform:scale(1.25) rotate(-6deg)} 60%{transform:scale(1.1) rotate(6deg)} }
+  .head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1vmin; max-width: 92%; font-size: 9vmin; line-height: 1.15; }
+  .head:empty { display: none; }
+  #game.two .head { font-size: 6vmin; }
+  .head .tile, #game.two .head .tile { width: 20vmin; height: 20vmin; font-size: 13vmin; }
+  #game.two .head .tile { width: 15vmin; height: 15vmin; font-size: 9.5vmin; }
+  .tile.ghost { background: rgba(255,255,255,.55); border: .7vmin dashed #2b2350; box-shadow: none; }
+  .shadow { filter: brightness(0); }
+  .choices.mem .tile { width: 21vmin; height: 21vmin; font-size: 13vmin; }
+  #game.two .choices.mem .tile { width: 20vmin; height: 20vmin; font-size: 12vmin; }
+  .card:not(.up) { background: #7c4dff; }
+  .choices.field { position: relative; align-self: stretch; flex: 1; min-height: 0; overflow: hidden; }
+  .balloon { position: absolute; bottom: -24vmin; width: 17vmin; height: 21vmin; padding: 0; border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+    box-shadow: inset -1.5vmin -1.5vmin 0 rgba(0,0,0,.15), inset 1.5vmin 1.5vmin 0 rgba(255,255,255,.35); animation: rise 6s linear infinite; }
+  #game.two .balloon { width: 13vmin; height: 16vmin; }
+  .balloon.bad { opacity: .25; }
+  .balloon.good { animation: popb .5s forwards; }
+  @keyframes rise { from { bottom: -24vmin; } to { bottom: 100%; } }
+  @keyframes popb { to { transform: scale(1.8); opacity: 0; } }
   .bar { display: flex; gap: 3vmin; align-items: center; justify-content: center; padding: 1vmin; flex: none; }
   #game.land .bar { flex-direction: column; }
   .bar .round { width: 11vmin; height: 11vmin; font-size: 6vmin; }
@@ -105,15 +123,15 @@
 const LANGS = { ar: "ar-SA", fr: "fr-FR", en: "en-US" };
 
 const T = {
-  fr: { pick: "Choisis un jeu", mode: "Un joueur, ou deux joueurs ?", bravo: ["Bravo !", "Super !", "Très bien !"], retry: "Essaie encore", win: "Bravo ! Tu as gagné !",
+  fr: { pick: "Choisis un jeu", mode: "Un joueur, ou deux joueurs ?", bravo: ["Bravo !", "Super !", "Très bien !"], retry: "Essaie encore", shadow: "À qui est cette ombre ?", count: "Compte ! Combien y en a-t-il ?", odd: "Trouve l'image différente", memory: "Trouve les deux images pareilles", balloon: "Éclate le ballon {x} !", win: "Bravo ! Tu as gagné !",
         win1: "Le joueur un a gagné !", win2: "Le joueur deux a gagné !",
         q: { letters: "Où est la lettre {x} ?", colors: "Où est la couleur {x} ?", numbers: "Où est le chiffre {x} ?", def: "Où est {x} ?" },
         cats: { letters: "Les lettres", colors: "Les couleurs", transport: "Les moyens de transport", shapes: "Les formes", animals: "Les animaux", numbers: "Les chiffres", fruits: "Les fruits et légumes", body: "Le corps" } },
-  en: { pick: "Choose a game", mode: "One player, or two players?", bravo: ["Well done!", "Great job!", "Very good!"], retry: "Try again", win: "Well done! You win!",
+  en: { pick: "Choose a game", mode: "One player, or two players?", bravo: ["Well done!", "Great job!", "Very good!"], retry: "Try again", shadow: "Whose shadow is this?", count: "Count! How many are there?", odd: "Find the different picture", memory: "Find the two matching pictures", balloon: "Pop the {x} balloon!", win: "Well done! You win!",
         win1: "Player one wins!", win2: "Player two wins!",
         q: { letters: "Where is the letter {x}?", colors: "Where is the color {x}?", numbers: "Where is the number {x}?", def: "Where is {x}?" },
         cats: { letters: "Letters", colors: "Colors", transport: "Transport", shapes: "Shapes", animals: "Animals", numbers: "Numbers", fruits: "Fruits and vegetables", body: "The body" } },
-  ar: { pick: "اِخْتَرْ لُعْبَة", mode: "لاعِبٌ واحِد، أَمْ لاعِبان؟", bravo: ["أَحْسَنْت!", "مُمْتاز!", "رائِع!"], retry: "حاوِلْ مَرَّةً أُخْرى", win: "أَحْسَنْت! لَقَدْ فُزْت!",
+  ar: { pick: "اِخْتَرْ لُعْبَة", mode: "لاعِبٌ واحِد، أَمْ لاعِبان؟", bravo: ["أَحْسَنْت!", "مُمْتاز!", "رائِع!"], retry: "حاوِلْ مَرَّةً أُخْرى", shadow: "لِمَنْ هذا الظِّلّ؟", count: "عُدَّ! كَمْ عَدَدُها؟", odd: "أَيْنَ الصّورَةُ المُخْتَلِفَة؟", memory: "اِبْحَثْ عَنِ الصّورَتَيْنِ المُتَشابِهَتَيْن", balloon: "فَرْقِعِ البالونَ {x}!", win: "أَحْسَنْت! لَقَدْ فُزْت!",
         win1: "فازَ اللاعِبُ الأَوَّل!", win2: "فازَ اللاعِبُ الثاني!",
         q: { letters: "أَيْنَ حَرْفُ {x}؟", colors: "أَيْنَ اللَّوْنُ {x}؟", numbers: "أَيْنَ الرَّقْمُ {x}؟", def: "أَيْنَ {x}؟" },
         cats: { letters: "الحُروف", colors: "الأَلْوان", transport: "وَسائِلُ النَّقْل", shapes: "الأَشْكال", animals: "الحَيَوانات", numbers: "الأَرْقام", fruits: "الفَواكِهُ وَالخُضَر", body: "الجِسْم" } }
@@ -193,11 +211,14 @@ const DATA = {
     .map(([t, n]) => ({ t, ar: n }))
 };
 const CATS = [["letters","🔤"],["colors","🎨"],["transport","🚗"],["shapes","🔺"],["animals","🐶"],["numbers","🔢"],["fruits","🍎"],["body","✋"]];
+// Style de chaque jeu : find = "où est… ?", balloons = ballons à éclater, shadow = ombre à reconnaître,
+// memory = paires à retrouver, count = compter, odd = trouver l'intrus
+const STYLE = { letters: "find", shapes: "find", body: "find", colors: "balloons", transport: "shadow", animals: "memory", numbers: "count", fruits: "odd" };
 const TILE_COLORS = ["#e53935","#1e88e5","#43a047","#fb8c00","#8e24aa"];
 
 // ---------- État ----------
 let lang = "fr", cat = "animals", players = 1;
-let gameId = 0, scores = [0, 0], target = null, locked = false, lastTarget = null, lastKey = "";
+let gameId = 0, scores = [0, 0], target = null, locked = false, lastTarget = null, lastKey = "", goal = 6, afterKey = null;
 const GOAL = { 1: 6, 2: 4 };
 
 const $ = s => document.querySelector(s);
@@ -278,52 +299,127 @@ function layout() { $("#game").classList.toggle("land", innerWidth > innerHeight
 addEventListener("resize", layout);
 
 function startGame() {
-  gameId++; scores = [0, 0]; lastTarget = null;
+  gameId++; scores = [0, 0]; lastTarget = null; locked = false;
+  const style = STYLE[cat];
+  goal = style === "memory" ? (players === 2 ? 3 : 4) : GOAL[players];
   const g = $("#game");
   g.className = "screen" + (players === 2 ? " two" : "");
-  const panel = n => `<div class="panel p${n}" data-p="${n}"><div class="stars"></div><div class="choices"></div></div>`;
+  const panel = n => `<div class="panel p${n}" data-p="${n}"><div class="stars"></div><div class="head"></div><div class="choices"></div></div>`;
   const bar = `<div class="bar"><button class="round" id="homeBtn">🏠</button><button class="round" id="speakBtn">🔊</button></div>`;
   g.innerHTML = players === 2 ? panel(2) + bar + panel(1) : bar + panel(1);
   $("#homeBtn").onclick = () => { gameId++; stopSound(); show("menu"); };
   $("#speakBtn").onclick = () => say(lastKey);
-  layout(); show("game"); nextRound();
+  layout(); show("game");
+  style === "memory" ? startMemory() : nextRound();
+}
+function setStars(n) { $(`.panel[data-p="${n}"] .stars`).textContent = "⭐".repeat(scores[n - 1]); }
+const digit = (n, i) => `<span style="color:${TILE_COLORS[i % TILE_COLORS.length]}">${n}</span>`;
+
+// Prépare une manche selon le style du jeu : la consigne (key), l'image du haut (head) et les réponses (choices)
+function buildRound() {
+  const style = STYLE[cat], pool = items();
+  const pickTarget = list => { let t; do { t = rnd(list); } while (t === lastTarget); lastTarget = t; return t; };
+
+  if (style === "balloons") {                       // éclater le ballon de la bonne couleur
+    const t = pickTarget(pool), others = shuffle(pool.filter(x => x !== t)).slice(0, players === 2 ? 3 : 4);
+    return { key: "b_colors_" + pool.indexOf(t), field: true, choices: [t, ...others].map(it => ({ color: it.c, ok: it === t })) };
+  }
+  if (style === "shadow") {                         // reconnaître une ombre
+    const t = pickTarget(pool), others = shuffle(pool.filter(x => x !== t)).slice(0, 2);
+    return { key: "shadow", head: `<div class="tile ghost"><span class="shadow">${t.e}</span></div>`,
+             choices: [t, ...others].map(it => ({ html: it.e, ok: it === t })) };
+  }
+  if (style === "count") {                          // compter des objets
+    const n = pickTarget([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    const others = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9].filter(x => x !== n && Math.abs(x - n) <= 3)).slice(0, 2);
+    return { key: "count", after: "n_" + (n - 1), head: rnd(DATA.fruits).e.repeat(n),
+             choices: [n, ...others].map((x, i) => ({ html: digit(x, i), ok: x === n })) };
+  }
+  if (style === "odd") {                            // trouver l'intrus
+    const [same, diff] = shuffle(pool);
+    return { key: "odd", choices: [same, same, same, diff].map(it => ({ html: it.e, ok: it === diff })) };
+  }
+  const t = pickTarget(pool), others = shuffle(pool.filter(x => x !== t)).slice(0, 2);   // "où est… ?"
+  return { key: "q_" + cat + "_" + pool.indexOf(t), choices: [t, ...others].map((it, i) => ({ html: tileHTML(it, i), ok: it === t })) };
 }
 
 function nextRound() {
   locked = false;
-  const pool = items();
-  do { target = rnd(pool); } while (target === lastTarget);
-  lastTarget = target;
-  const others = shuffle(pool.filter(x => x !== target)).slice(0, 2);
+  const r = buildRound();
+  afterKey = r.after || null;
   $$(".panel").forEach(p => {
     const n = +p.dataset.p;
-    p.querySelector(".stars").textContent = "⭐".repeat(scores[n - 1]);
-    const box = p.querySelector(".choices"); box.innerHTML = "";
-    shuffle([target, ...others]).forEach((it, i) => {
-      const b = document.createElement("button"); b.className = "tile";
-      b.innerHTML = tileHTML(it, i);
-      b.onclick = () => pick(b, it, n);
+    setStars(n);
+    p.querySelector(".head").innerHTML = r.head || "";
+    const box = p.querySelector(".choices");
+    box.className = "choices" + (r.field ? " field" : ""); box.innerHTML = "";
+    const list = shuffle(r.choices);
+    list.forEach((c, i) => {
+      const b = document.createElement("button");
+      if (r.field) {                                 // un ballon qui monte
+        b.className = "balloon"; b.style.background = c.color;
+        b.style.left = (2 + i * (96 / list.length)) + "%";
+        b.style.animationDuration = (5 + Math.random() * 3) + "s";
+        b.style.animationDelay = (-Math.random() * 6) + "s";
+      } else { b.className = "tile"; b.innerHTML = c.html; }
+      b.onclick = () => pick(b, c.ok, n);
       box.appendChild(b);
     });
   });
-  lastKey = "q_" + cat + "_" + pool.indexOf(target);
+  lastKey = r.key;
   say(lastKey);
 }
 
-function pick(btn, it, n) {
+function pick(btn, ok, n) {
   if (locked || btn.classList.contains("bad")) return;
-  if (it !== target) {
+  if (!ok) {
     btn.classList.add("bad"); beep([220, 160], 0.18, "square");
     say(["retry", lastKey]);
     return;
   }
   const id = gameId; const later = (f, ms) => setTimeout(() => { if (id === gameId) f(); }, ms);
+  if (btn.classList.contains("balloon")) btn.style.bottom = getComputedStyle(btn).bottom;   // le ballon éclate là où il est
   locked = true; btn.classList.add("good"); beep([523, 659, 784, 1047]);
-  scores[n - 1]++;
-  btn.closest(".panel").querySelector(".stars").textContent = "⭐".repeat(scores[n - 1]);
-  if (scores[n - 1] >= GOAL[players]) return later(() => win(n), 1100);
-  say("bravo" + Math.floor(Math.random() * 3));
-  later(nextRound, 1800);
+  scores[n - 1]++; setStars(n);
+  if (scores[n - 1] >= goal) return later(() => win(n), 1100);
+  const bravo = "bravo" + Math.floor(Math.random() * 3);
+  say(afterKey ? [afterKey, bravo] : bravo);
+  later(nextRound, afterKey ? 2800 : 1800);
+}
+
+// Jeu de mémoire : retrouver les paires. À 2 joueurs, chacun a son plateau et le premier qui finit gagne.
+function startMemory() {
+  lastKey = "memory"; say(lastKey);
+  const set = shuffle(DATA.animals).slice(0, goal);
+  $$(".panel").forEach(p => {
+    const n = +p.dataset.p; setStars(n);
+    p.querySelector(".head").innerHTML = "";
+    const box = p.querySelector(".choices"); box.className = "choices mem"; box.innerHTML = "";
+    let open = null, busy = false;
+    shuffle([...set, ...set]).forEach(it => {
+      const b = document.createElement("button"); b.className = "tile card"; b.textContent = "❓";
+      b.onclick = () => {
+        if (locked || busy || b.classList.contains("up")) return;
+        const id = gameId;
+        b.classList.add("up"); b.textContent = it.e; beep([660], 0.08);
+        if (!open) { open = { b, it }; return; }
+        const first = open; open = null;
+        if (first.it === it) {
+          first.b.classList.add("good"); b.classList.add("good"); beep([523, 659, 784, 1047]);
+          scores[n - 1]++; setStars(n);
+          if (scores[n - 1] >= goal) { locked = true; setTimeout(() => { if (id === gameId) win(n); }, 1100); }
+        } else {
+          busy = true; beep([220, 160], 0.18, "square");
+          setTimeout(() => {
+            if (id !== gameId) return;
+            [first.b, b].forEach(x => { x.classList.remove("up"); x.textContent = "❓"; });
+            busy = false;
+          }, 900);
+        }
+      };
+      box.appendChild(b);
+    });
+  });
 }
 
 function win(n) {

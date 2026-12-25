@@ -38,6 +38,14 @@ for (const langue of ["ar", "fr", "en"]) {
   t.bravo.forEach((texte, i) => ajouter("bravo" + i, texte));
   ajouter("chooselang", { ar: "اِخْتَرِ اللُّغَة", fr: "Choisis la langue", en: "Choose the language" }[langue]);
 
+  // Consignes des autres styles de jeux
+  ajouter("shadow", t.shadow);   // "À qui est cette ombre ?"
+  ajouter("count", t.count);     // "Compte ! Combien y en a-t-il ?"
+  ajouter("odd", t.odd);         // "Trouve l'image différente"
+  ajouter("memory", t.memory);   // "Trouve les deux images pareilles"
+  DATA.colors.forEach((c, i) => ajouter(`b_colors_${i}`, t.balloon.replace("{x}", c[langue])));   // "Éclate le ballon rouge !"
+  DATA.numbers.forEach((n, i) => ajouter(`n_${i}`, n[langue]));                                    // "un", "deux"… (dit après avoir compté)
+
   // Nom de chaque jeu : cat_colors, cat_animals…
   for (const jeu in t.cats) ajouter("cat_" + jeu, t.cats[jeu]);
 

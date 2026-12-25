@@ -51,6 +51,121 @@
  },
  {
   "lang": "ar",
+  "file": "ar/shadow.mp3",
+  "text": "لِمَنْ هذا الظِّلّ؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/count.mp3",
+  "text": "عُدَّ! كَمْ عَدَدُها؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/odd.mp3",
+  "text": "أَيْنَ الصّورَةُ المُخْتَلِفَة؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/memory.mp3",
+  "text": "اِبْحَثْ عَنِ الصّورَتَيْنِ المُتَشابِهَتَيْن"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_0.mp3",
+  "text": "فَرْقِعِ البالونَ الأَحْمَر!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_1.mp3",
+  "text": "فَرْقِعِ البالونَ الأَزْرَق!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_2.mp3",
+  "text": "فَرْقِعِ البالونَ الأَخْضَر!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_3.mp3",
+  "text": "فَرْقِعِ البالونَ الأَصْفَر!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_4.mp3",
+  "text": "فَرْقِعِ البالونَ البُرْتُقالي!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_5.mp3",
+  "text": "فَرْقِعِ البالونَ البَنَفْسَجي!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_6.mp3",
+  "text": "فَرْقِعِ البالونَ الوَرْدي!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_7.mp3",
+  "text": "فَرْقِعِ البالونَ الأَسْوَد!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/b_colors_8.mp3",
+  "text": "فَرْقِعِ البالونَ البُنِّي!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_0.mp3",
+  "text": "واحِد"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_1.mp3",
+  "text": "اِثْنان"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_2.mp3",
+  "text": "ثَلاثَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_3.mp3",
+  "text": "أَرْبَعَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_4.mp3",
+  "text": "خَمْسَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_5.mp3",
+  "text": "سِتَّة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_6.mp3",
+  "text": "سَبْعَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_7.mp3",
+  "text": "ثَمانِيَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_8.mp3",
+  "text": "تِسْعَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/n_9.mp3",
+  "text": "عَشَرَة"
+ },
+ {
+  "lang": "ar",
   "file": "ar/cat_letters.mp3",
   "text": "الحُروف"
  },
@@ -596,6 +711,121 @@
  },
  {
   "lang": "fr",
+  "file": "fr/shadow.mp3",
+  "text": "À qui est cette ombre ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/count.mp3",
+  "text": "Compte ! Combien y en a-t-il ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/odd.mp3",
+  "text": "Trouve l'image différente"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/memory.mp3",
+  "text": "Trouve les deux images pareilles"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_0.mp3",
+  "text": "Éclate le ballon rouge !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_1.mp3",
+  "text": "Éclate le ballon bleu !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_2.mp3",
+  "text": "Éclate le ballon vert !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_3.mp3",
+  "text": "Éclate le ballon jaune !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_4.mp3",
+  "text": "Éclate le ballon orange !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_5.mp3",
+  "text": "Éclate le ballon violet !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_6.mp3",
+  "text": "Éclate le ballon rose !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_7.mp3",
+  "text": "Éclate le ballon noir !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/b_colors_8.mp3",
+  "text": "Éclate le ballon marron !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_0.mp3",
+  "text": "un"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_1.mp3",
+  "text": "deux"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_2.mp3",
+  "text": "trois"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_3.mp3",
+  "text": "quatre"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_4.mp3",
+  "text": "cinq"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_5.mp3",
+  "text": "six"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_6.mp3",
+  "text": "sept"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_7.mp3",
+  "text": "huit"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_8.mp3",
+  "text": "neuf"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/n_9.mp3",
+  "text": "dix"
+ },
+ {
+  "lang": "fr",
   "file": "fr/cat_letters.mp3",
   "text": "Les lettres"
  },
@@ -1128,6 +1358,121 @@
   "lang": "en",
   "file": "en/chooselang.mp3",
   "text": "Choose the language"
+ },
+ {
+  "lang": "en",
+  "file": "en/shadow.mp3",
+  "text": "Whose shadow is this?"
+ },
+ {
+  "lang": "en",
+  "file": "en/count.mp3",
+  "text": "Count! How many are there?"
+ },
+ {
+  "lang": "en",
+  "file": "en/odd.mp3",
+  "text": "Find the different picture"
+ },
+ {
+  "lang": "en",
+  "file": "en/memory.mp3",
+  "text": "Find the two matching pictures"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_0.mp3",
+  "text": "Pop the red balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_1.mp3",
+  "text": "Pop the blue balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_2.mp3",
+  "text": "Pop the green balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_3.mp3",
+  "text": "Pop the yellow balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_4.mp3",
+  "text": "Pop the orange balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_5.mp3",
+  "text": "Pop the purple balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_6.mp3",
+  "text": "Pop the pink balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_7.mp3",
+  "text": "Pop the black balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/b_colors_8.mp3",
+  "text": "Pop the brown balloon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_0.mp3",
+  "text": "one"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_1.mp3",
+  "text": "two"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_2.mp3",
+  "text": "three"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_3.mp3",
+  "text": "four"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_4.mp3",
+  "text": "five"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_5.mp3",
+  "text": "six"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_6.mp3",
+  "text": "seven"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_7.mp3",
+  "text": "eight"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_8.mp3",
+  "text": "nine"
+ },
+ {
+  "lang": "en",
+  "file": "en/n_9.mp3",
+  "text": "ten"
  },
  {
   "lang": "en",
