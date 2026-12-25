@@ -166,6 +166,181 @@
  },
  {
   "lang": "ar",
+  "file": "ar/puzzle.mp3",
+  "text": "أَكْمِلِ الصّورَة"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_0.mp3",
+  "text": "القِطَّة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_1.mp3",
+  "text": "الكَلْب!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_2.mp3",
+  "text": "البَقَرَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_3.mp3",
+  "text": "الحِصان!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_4.mp3",
+  "text": "الخَروف!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_5.mp3",
+  "text": "الدَّجاجَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_6.mp3",
+  "text": "السَّمَكَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_7.mp3",
+  "text": "الفيل!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_8.mp3",
+  "text": "الأَسَد!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_9.mp3",
+  "text": "الأَرْنَب!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_10.mp3",
+  "text": "العُصْفور!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_animals_11.mp3",
+  "text": "القِرْد!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_0.mp3",
+  "text": "السَّيّارَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_1.mp3",
+  "text": "الحافِلَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_2.mp3",
+  "text": "الطّائِرَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_3.mp3",
+  "text": "القِطار!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_4.mp3",
+  "text": "الدَّرّاجَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_5.mp3",
+  "text": "القارِب!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_6.mp3",
+  "text": "المِرْوَحِيَّة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_7.mp3",
+  "text": "الصّاروخ!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_8.mp3",
+  "text": "الشّاحِنَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_9.mp3",
+  "text": "المِتْرو!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_10.mp3",
+  "text": "الجَرّار!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_transport_11.mp3",
+  "text": "سَيّارَةُ الإِسْعاف!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_0.mp3",
+  "text": "التُّفّاحَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_1.mp3",
+  "text": "المَوْزَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_2.mp3",
+  "text": "البُرْتُقالَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_3.mp3",
+  "text": "الفَراوْلَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_4.mp3",
+  "text": "العِنَب!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_5.mp3",
+  "text": "البِطّيخ!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_6.mp3",
+  "text": "اللَّيْمون!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_7.mp3",
+  "text": "الإِجّاصَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_8.mp3",
+  "text": "الجَزَرَة!"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/name_fruits_9.mp3",
+  "text": "الطَّماطِم!"
+ },
+ {
+  "lang": "ar",
   "file": "ar/cat_letters.mp3",
   "text": "الحُروف"
  },
@@ -198,11 +373,6 @@
   "lang": "ar",
   "file": "ar/cat_fruits.mp3",
   "text": "الفَواكِهُ وَالخُضَر"
- },
- {
-  "lang": "ar",
-  "file": "ar/cat_body.mp3",
-  "text": "الجِسْم"
  },
  {
   "lang": "ar",
@@ -356,6 +526,21 @@
  },
  {
   "lang": "ar",
+  "file": "ar/q_transport_9.mp3",
+  "text": "أَيْنَ المِتْرو؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_10.mp3",
+  "text": "أَيْنَ الجَرّار؟"
+ },
+ {
+  "lang": "ar",
+  "file": "ar/q_transport_11.mp3",
+  "text": "أَيْنَ سَيّارَةُ الإِسْعاف؟"
+ },
+ {
+  "lang": "ar",
   "file": "ar/q_shapes_0.mp3",
   "text": "أَيْنَ الدّائِرَة؟"
  },
@@ -483,41 +668,6 @@
   "lang": "ar",
   "file": "ar/q_fruits_9.mp3",
   "text": "أَيْنَ الطَّماطِم؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_0.mp3",
-  "text": "أَيْنَ العَيْن؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_1.mp3",
-  "text": "أَيْنَ الأُذُن؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_2.mp3",
-  "text": "أَيْنَ الأَنْف؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_3.mp3",
-  "text": "أَيْنَ الفَم؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_4.mp3",
-  "text": "أَيْنَ اليَد؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_5.mp3",
-  "text": "أَيْنَ القَدَم؟"
- },
- {
-  "lang": "ar",
-  "file": "ar/q_body_6.mp3",
-  "text": "أَيْنَ السِّنّ؟"
  },
  {
   "lang": "ar",
@@ -826,6 +976,181 @@
  },
  {
   "lang": "fr",
+  "file": "fr/puzzle.mp3",
+  "text": "Complète le puzzle"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_0.mp3",
+  "text": "C'est le chat !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_1.mp3",
+  "text": "C'est le chien !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_2.mp3",
+  "text": "C'est la vache !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_3.mp3",
+  "text": "C'est le cheval !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_4.mp3",
+  "text": "C'est le mouton !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_5.mp3",
+  "text": "C'est la poule !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_6.mp3",
+  "text": "C'est le poisson !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_7.mp3",
+  "text": "C'est l'éléphant !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_8.mp3",
+  "text": "C'est le lion !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_9.mp3",
+  "text": "C'est le lapin !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_10.mp3",
+  "text": "C'est l'oiseau !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_animals_11.mp3",
+  "text": "C'est le singe !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_0.mp3",
+  "text": "C'est la voiture !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_1.mp3",
+  "text": "C'est le bus !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_2.mp3",
+  "text": "C'est l'avion !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_3.mp3",
+  "text": "C'est le train !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_4.mp3",
+  "text": "C'est le vélo !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_5.mp3",
+  "text": "C'est le bateau !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_6.mp3",
+  "text": "C'est l'hélicoptère !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_7.mp3",
+  "text": "C'est la fusée !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_8.mp3",
+  "text": "C'est le camion !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_9.mp3",
+  "text": "C'est le métro !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_10.mp3",
+  "text": "C'est le tracteur !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_transport_11.mp3",
+  "text": "C'est l'ambulance !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_0.mp3",
+  "text": "C'est la pomme !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_1.mp3",
+  "text": "C'est la banane !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_2.mp3",
+  "text": "C'est l'orange !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_3.mp3",
+  "text": "C'est la fraise !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_4.mp3",
+  "text": "C'est le raisin !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_5.mp3",
+  "text": "C'est la pastèque !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_6.mp3",
+  "text": "C'est le citron !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_7.mp3",
+  "text": "C'est la poire !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_8.mp3",
+  "text": "C'est la carotte !"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/name_fruits_9.mp3",
+  "text": "C'est la tomate !"
+ },
+ {
+  "lang": "fr",
   "file": "fr/cat_letters.mp3",
   "text": "Les lettres"
  },
@@ -858,11 +1183,6 @@
   "lang": "fr",
   "file": "fr/cat_fruits.mp3",
   "text": "Les fruits et légumes"
- },
- {
-  "lang": "fr",
-  "file": "fr/cat_body.mp3",
-  "text": "Le corps"
  },
  {
   "lang": "fr",
@@ -1016,6 +1336,21 @@
  },
  {
   "lang": "fr",
+  "file": "fr/q_transport_9.mp3",
+  "text": "Où est le métro ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_10.mp3",
+  "text": "Où est le tracteur ?"
+ },
+ {
+  "lang": "fr",
+  "file": "fr/q_transport_11.mp3",
+  "text": "Où est l'ambulance ?"
+ },
+ {
+  "lang": "fr",
   "file": "fr/q_shapes_0.mp3",
   "text": "Où est le cercle ?"
  },
@@ -1143,41 +1478,6 @@
   "lang": "fr",
   "file": "fr/q_fruits_9.mp3",
   "text": "Où est la tomate ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_0.mp3",
-  "text": "Où est l'œil ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_1.mp3",
-  "text": "Où est l'oreille ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_2.mp3",
-  "text": "Où est le nez ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_3.mp3",
-  "text": "Où est la bouche ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_4.mp3",
-  "text": "Où est la main ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_5.mp3",
-  "text": "Où est le pied ?"
- },
- {
-  "lang": "fr",
-  "file": "fr/q_body_6.mp3",
-  "text": "Où est la dent ?"
  },
  {
   "lang": "fr",
@@ -1476,6 +1776,181 @@
  },
  {
   "lang": "en",
+  "file": "en/puzzle.mp3",
+  "text": "Finish the puzzle"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_0.mp3",
+  "text": "It's the cat!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_1.mp3",
+  "text": "It's the dog!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_2.mp3",
+  "text": "It's the cow!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_3.mp3",
+  "text": "It's the horse!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_4.mp3",
+  "text": "It's the sheep!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_5.mp3",
+  "text": "It's the chicken!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_6.mp3",
+  "text": "It's the fish!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_7.mp3",
+  "text": "It's the elephant!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_8.mp3",
+  "text": "It's the lion!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_9.mp3",
+  "text": "It's the rabbit!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_10.mp3",
+  "text": "It's the bird!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_animals_11.mp3",
+  "text": "It's the monkey!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_0.mp3",
+  "text": "It's the car!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_1.mp3",
+  "text": "It's the bus!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_2.mp3",
+  "text": "It's the airplane!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_3.mp3",
+  "text": "It's the train!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_4.mp3",
+  "text": "It's the bicycle!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_5.mp3",
+  "text": "It's the boat!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_6.mp3",
+  "text": "It's the helicopter!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_7.mp3",
+  "text": "It's the rocket!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_8.mp3",
+  "text": "It's the truck!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_9.mp3",
+  "text": "It's the metro!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_10.mp3",
+  "text": "It's the tractor!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_transport_11.mp3",
+  "text": "It's the ambulance!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_0.mp3",
+  "text": "It's the apple!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_1.mp3",
+  "text": "It's the banana!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_2.mp3",
+  "text": "It's the orange!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_3.mp3",
+  "text": "It's the strawberry!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_4.mp3",
+  "text": "It's the grapes!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_5.mp3",
+  "text": "It's the watermelon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_6.mp3",
+  "text": "It's the lemon!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_7.mp3",
+  "text": "It's the pear!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_8.mp3",
+  "text": "It's the carrot!"
+ },
+ {
+  "lang": "en",
+  "file": "en/name_fruits_9.mp3",
+  "text": "It's the tomato!"
+ },
+ {
+  "lang": "en",
   "file": "en/cat_letters.mp3",
   "text": "Letters"
  },
@@ -1508,11 +1983,6 @@
   "lang": "en",
   "file": "en/cat_fruits.mp3",
   "text": "Fruits and vegetables"
- },
- {
-  "lang": "en",
-  "file": "en/cat_body.mp3",
-  "text": "The body"
  },
  {
   "lang": "en",
@@ -1666,6 +2136,21 @@
  },
  {
   "lang": "en",
+  "file": "en/q_transport_9.mp3",
+  "text": "Where is the metro?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_10.mp3",
+  "text": "Where is the tractor?"
+ },
+ {
+  "lang": "en",
+  "file": "en/q_transport_11.mp3",
+  "text": "Where is the ambulance?"
+ },
+ {
+  "lang": "en",
   "file": "en/q_shapes_0.mp3",
   "text": "Where is the circle?"
  },
@@ -1793,41 +2278,6 @@
   "lang": "en",
   "file": "en/q_fruits_9.mp3",
   "text": "Where is the tomato?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_0.mp3",
-  "text": "Where is the eye?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_1.mp3",
-  "text": "Where is the ear?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_2.mp3",
-  "text": "Where is the nose?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_3.mp3",
-  "text": "Where is the mouth?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_4.mp3",
-  "text": "Where is the hand?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_5.mp3",
-  "text": "Where is the foot?"
- },
- {
-  "lang": "en",
-  "file": "en/q_body_6.mp3",
-  "text": "Where is the tooth?"
  },
  {
   "lang": "en",

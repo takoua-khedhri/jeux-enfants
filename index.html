@@ -140,6 +140,20 @@
   .panel.p1 { background: rgba(255,255,255,.28); }
   .panel.p2 { background: rgba(255,224,130,.5); }
   .bar { background: rgba(255,255,255,.55); }
+  .panel { --b: 36vmin; }
+  #game.two .panel { --b: 24vmin; }
+  .pzb { position: relative; width: var(--b); height: var(--b); box-sizing: content-box; background: #fff; border-radius: 3vmin; border: .9vmin solid #29b6f6; overflow: hidden; }
+  .pzb .ghost { position: absolute; inset: 0; font-size: calc(var(--b) * .78); line-height: var(--b); text-align: center; opacity: .16; filter: grayscale(1); }
+  .slot { position: absolute; width: 50%; height: 50%; left: calc(var(--c) * 50%); top: calc(var(--r) * 50%); overflow: hidden; }
+  .slot.now { outline: .8vmin dashed #ff5722; outline-offset: -.8vmin; background: rgba(255,224,130,.7); animation: blink .9s ease-in-out infinite; }
+  @keyframes blink { 50% { background: rgba(255,224,130,.15); } }
+  .pc { display: block; position: relative; flex: none; width: calc(var(--b) / 2); height: calc(var(--b) / 2); overflow: hidden; }
+  .pc > span { position: absolute; left: calc(var(--c) * var(--b) / -2); top: calc(var(--r) * var(--b) / -2); width: var(--b); height: var(--b);
+    font-size: calc(var(--b) * .78); line-height: var(--b); text-align: center; }
+  .choices.pztray .tile, #game.two .choices.pztray .tile { width: calc(var(--b) / 2 + 1.8vmin); height: calc(var(--b) / 2 + 1.8vmin); border-radius: 2.5vmin; overflow: hidden; padding: 0; }
+  .tile.used { visibility: hidden; }
+  .tile.shake { animation: shake .4s; }
+  .pzb.done { border-color: #2e7d32; animation: pop .8s; }
   .confetti { position: fixed; top: -12vmin; z-index: 9; pointer-events: none; animation: fall 3s linear forwards; }
   @keyframes fall { to { transform: translateY(125vh) rotate(540deg); } }
   #win .stars { font-size: 8vmin; height: 11vmin; }
@@ -206,18 +220,18 @@
 const LANGS = { ar: "ar-SA", fr: "fr-FR", en: "en-US" };
 
 const T = {
-  fr: { pick: "Choisis un jeu", mode: "Un joueur, ou deux joueurs ?", bravo: ["Bravo !", "Super !", "Très bien !"], retry: "Essaie encore", shadow: "À qui est cette ombre ?", count: "Compte ! Combien y en a-t-il ?", odd: "Trouve l'image différente", memory: "Trouve les deux images pareilles", balloon: "Éclate le ballon {x} !", win: "Bravo ! Tu as gagné !",
+  fr: { pick: "Choisis un jeu", mode: "Un joueur, ou deux joueurs ?", bravo: ["Bravo !", "Super !", "Très bien !"], retry: "Essaie encore", shadow: "À qui est cette ombre ?", count: "Compte ! Combien y en a-t-il ?", odd: "Trouve l'image différente", memory: "Trouve les deux images pareilles", balloon: "Éclate le ballon {x} !", puzzle: "Complète le puzzle", name: "C'est {x} !", win: "Bravo ! Tu as gagné !",
         win1: "Le joueur un a gagné !", win2: "Le joueur deux a gagné !",
         q: { letters: "Où est la lettre {x} ?", colors: "Où est la couleur {x} ?", numbers: "Où est le chiffre {x} ?", def: "Où est {x} ?" },
-        cats: { letters: "Les lettres", colors: "Les couleurs", transport: "Les moyens de transport", shapes: "Les formes", animals: "Les animaux", numbers: "Les chiffres", fruits: "Les fruits et légumes", body: "Le corps" } },
-  en: { pick: "Choose a game", mode: "One player, or two players?", bravo: ["Well done!", "Great job!", "Very good!"], retry: "Try again", shadow: "Whose shadow is this?", count: "Count! How many are there?", odd: "Find the different picture", memory: "Find the two matching pictures", balloon: "Pop the {x} balloon!", win: "Well done! You win!",
+        cats: { letters: "Les lettres", colors: "Les couleurs", transport: "Les moyens de transport", shapes: "Les formes", animals: "Les animaux", numbers: "Les chiffres", fruits: "Les fruits et légumes" } },
+  en: { pick: "Choose a game", mode: "One player, or two players?", bravo: ["Well done!", "Great job!", "Very good!"], retry: "Try again", shadow: "Whose shadow is this?", count: "Count! How many are there?", odd: "Find the different picture", memory: "Find the two matching pictures", balloon: "Pop the {x} balloon!", puzzle: "Finish the puzzle", name: "It's {x}!", win: "Well done! You win!",
         win1: "Player one wins!", win2: "Player two wins!",
         q: { letters: "Where is the letter {x}?", colors: "Where is the color {x}?", numbers: "Where is the number {x}?", def: "Where is {x}?" },
-        cats: { letters: "Letters", colors: "Colors", transport: "Transport", shapes: "Shapes", animals: "Animals", numbers: "Numbers", fruits: "Fruits and vegetables", body: "The body" } },
-  ar: { pick: "اِخْتَرْ لُعْبَة", mode: "لاعِبٌ واحِد، أَمْ لاعِبان؟", bravo: ["أَحْسَنْت!", "مُمْتاز!", "رائِع!"], retry: "حاوِلْ مَرَّةً أُخْرى", shadow: "لِمَنْ هذا الظِّلّ؟", count: "عُدَّ! كَمْ عَدَدُها؟", odd: "أَيْنَ الصّورَةُ المُخْتَلِفَة؟", memory: "اِبْحَثْ عَنِ الصّورَتَيْنِ المُتَشابِهَتَيْن", balloon: "فَرْقِعِ البالونَ {x}!", win: "أَحْسَنْت! لَقَدْ فُزْت!",
+        cats: { letters: "Letters", colors: "Colors", transport: "Transport", shapes: "Shapes", animals: "Animals", numbers: "Numbers", fruits: "Fruits and vegetables" } },
+  ar: { pick: "اِخْتَرْ لُعْبَة", mode: "لاعِبٌ واحِد، أَمْ لاعِبان؟", bravo: ["أَحْسَنْت!", "مُمْتاز!", "رائِع!"], retry: "حاوِلْ مَرَّةً أُخْرى", shadow: "لِمَنْ هذا الظِّلّ؟", count: "عُدَّ! كَمْ عَدَدُها؟", odd: "أَيْنَ الصّورَةُ المُخْتَلِفَة؟", memory: "اِبْحَثْ عَنِ الصّورَتَيْنِ المُتَشابِهَتَيْن", balloon: "فَرْقِعِ البالونَ {x}!", puzzle: "أَكْمِلِ الصّورَة", name: "{x}!", win: "أَحْسَنْت! لَقَدْ فُزْت!",
         win1: "فازَ اللاعِبُ الأَوَّل!", win2: "فازَ اللاعِبُ الثاني!",
         q: { letters: "أَيْنَ حَرْفُ {x}؟", colors: "أَيْنَ اللَّوْنُ {x}؟", numbers: "أَيْنَ الرَّقْمُ {x}؟", def: "أَيْنَ {x}؟" },
-        cats: { letters: "الحُروف", colors: "الأَلْوان", transport: "وَسائِلُ النَّقْل", shapes: "الأَشْكال", animals: "الحَيَوانات", numbers: "الأَرْقام", fruits: "الفَواكِهُ وَالخُضَر", body: "الجِسْم" } }
+        cats: { letters: "الحُروف", colors: "الأَلْوان", transport: "وَسائِلُ النَّقْل", shapes: "الأَشْكال", animals: "الحَيَوانات", numbers: "الأَرْقام", fruits: "الفَواكِهُ وَالخُضَر" } }
 };
 
 const shape = inner => `<svg viewBox="0 0 100 100">${inner}</svg>`;
@@ -256,7 +270,10 @@ const DATA = {
     { e: "⛵", fr: "le bateau", en: "the boat", ar: "القارِب" },
     { e: "🚁", fr: "l'hélicoptère", en: "the helicopter", ar: "المِرْوَحِيَّة" },
     { e: "🚀", fr: "la fusée", en: "the rocket", ar: "الصّاروخ" },
-    { e: "🚚", fr: "le camion", en: "the truck", ar: "الشّاحِنَة" }
+    { e: "🚚", fr: "le camion", en: "the truck", ar: "الشّاحِنَة" },
+    { e: "🚇", fr: "le métro", en: "the metro", ar: "المِتْرو" },
+    { e: "🚜", fr: "le tracteur", en: "the tractor", ar: "الجَرّار" },
+    { e: "🚑", fr: "l'ambulance", en: "the ambulance", ar: "سَيّارَةُ الإِسْعاف" }
   ],
   shapes: [
     { h: shape('<circle cx="50" cy="50" r="45" fill="#e53935"/>'), fr: "le cercle", en: "the circle", ar: "الدّائِرَة" },
@@ -280,23 +297,14 @@ const DATA = {
     { e: "🥕", fr: "la carotte", en: "the carrot", ar: "الجَزَرَة" },
     { e: "🍅", fr: "la tomate", en: "the tomato", ar: "الطَّماطِم" }
   ],
-  body: [
-    { e: "👁️", fr: "l'œil", en: "the eye", ar: "العَيْن" },
-    { e: "👂", fr: "l'oreille", en: "the ear", ar: "الأُذُن" },
-    { e: "👃", fr: "le nez", en: "the nose", ar: "الأَنْف" },
-    { e: "👄", fr: "la bouche", en: "the mouth", ar: "الفَم" },
-    { e: "✋", fr: "la main", en: "the hand", ar: "اليَد" },
-    { e: "🦶", fr: "le pied", en: "the foot", ar: "القَدَم" },
-    { e: "🦷", fr: "la dent", en: "the tooth", ar: "السِّنّ" }
-  ],
   lettersLatin: "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(l => ({ t: l, fr: l, en: l })),
   lettersAr: [["ا","أَلِف"],["ب","باء"],["ت","تاء"],["ث","ثاء"],["ج","جيم"],["ح","حاء"],["خ","خاء"],["د","دال"],["ذ","ذال"],["ر","راء"],["ز","زاي"],["س","سين"],["ش","شين"],["ص","صاد"],["ض","ضاد"],["ط","طاء"],["ظ","ظاء"],["ع","عَيْن"],["غ","غَيْن"],["ف","فاء"],["ق","قاف"],["ك","كاف"],["ل","لام"],["م","ميم"],["ن","نون"],["ه","هاء"],["و","واو"],["ي","ياء"]]
     .map(([t, n]) => ({ t, ar: n }))
 };
-const CATS = [["letters","🔤"],["colors","🎨"],["transport","🚗"],["shapes","🔺"],["animals","🐶"],["numbers","🔢"],["fruits","🍎"],["body","✋"]];
+const CATS = [["letters","🔤"],["colors","🎨"],["transport","🚗"],["shapes","🔺"],["animals","🐶"],["numbers","🔢"],["fruits","🍎"]];
 // Style de chaque jeu : find = "où est… ?", balloons = ballons à éclater, shadow = ombre à reconnaître,
-// memory = paires à retrouver, count = compter, odd = trouver l'intrus
-const STYLE = { letters: "find", shapes: "find", body: "find", colors: "balloons", transport: "shadow", animals: "memory", numbers: "count", fruits: "odd" };
+// memory = paires à retrouver, count = compter, puzzle = image à reconstituer
+const STYLE = { letters: "find", shapes: "find", colors: "balloons", transport: "shadow", animals: "puzzle", numbers: "count", fruits: "memory" };
 const TILE_COLORS = ["#e53935","#1e88e5","#43a047","#fb8c00","#8e24aa"];
 
 // ---------- État ----------
@@ -384,7 +392,7 @@ addEventListener("resize", layout);
 function startGame() {
   gameId++; scores = [0, 0]; lastTarget = null; locked = false;
   const style = STYLE[cat];
-  goal = style === "memory" ? (players === 2 ? 3 : 4) : GOAL[players];
+  goal = style === "memory" || style === "puzzle" ? (players === 2 ? 3 : 4) : GOAL[players];
   const g = $("#game");
   g.className = "screen" + (players === 2 ? " two" : "");
   const panel = n => `<div class="panel p${n}" data-p="${n}"><div class="stars"></div><div class="head"></div><div class="choices"></div></div>`;
@@ -393,7 +401,7 @@ function startGame() {
   $("#homeBtn").onclick = () => { gameId++; stopSound(); show("menu"); };
   $("#speakBtn").onclick = () => say(lastKey);
   layout(); show("game");
-  style === "memory" ? startMemory() : nextRound();
+  style === "memory" ? startMemory() : style === "puzzle" ? puzzleRound() : nextRound();
 }
 function setStars(n) {   // étoiles gagnées + étoiles grises qui restent à gagner
   $(`.panel[data-p="${n}"] .stars`).innerHTML = "⭐".repeat(scores[n - 1]) + `<span class="off">${"⭐".repeat(Math.max(0, goal - scores[n - 1]))}</span>`;
@@ -420,7 +428,7 @@ function buildRound() {
   }
   if (style === "shadow") {                         // reconnaître une ombre
     const t = pickTarget(pool), others = shuffle(pool.filter(x => x !== t)).slice(0, 2);
-    return { key: "shadow", head: `<div class="tile ghost"><span class="shadow">${t.e}</span></div>`,
+    return { key: "shadow", after: "name_transport_" + pool.indexOf(t), head: `<div class="tile ghost"><span class="shadow">${t.e}</span></div>`,
              choices: [t, ...others].map(it => ({ html: it.e, ok: it === t })) };
   }
   if (style === "count") {                          // compter des objets
@@ -484,7 +492,7 @@ function pick(btn, ok, n) {
 // Jeu de mémoire : retrouver les paires. À 2 joueurs, chacun a son plateau et le premier qui finit gagne.
 function startMemory() {
   lastKey = "memory"; say(lastKey);
-  const set = shuffle(DATA.animals).slice(0, goal);
+  const set = shuffle(items()).slice(0, goal);
   $$(".panel").forEach(p => {
     const n = +p.dataset.p; setStars(n);
     p.querySelector(".head").innerHTML = "";
@@ -500,6 +508,7 @@ function startMemory() {
         const first = open; open = null;
         if (first.it === it) {
           first.b.classList.add("good"); b.classList.add("good"); beep([523, 659, 784, 1047]); confetti(8);
+          say("name_" + cat + "_" + items().indexOf(it));   // dit le nom de l'image trouvée
           scores[n - 1]++; setStars(n);
           if (scores[n - 1] >= goal) { locked = true; setTimeout(() => { if (id === gameId) win(n); }, 1100); }
         } else {
@@ -514,6 +523,45 @@ function startMemory() {
       box.appendChild(b);
     });
   });
+}
+
+// Puzzle : l'image est coupée en 4 morceaux. Une case clignote, l'enfant touche le morceau qui va dedans.
+// Quand l'image est complète, la voix dit le nom de l'animal.
+function puzzleRound() {
+  locked = false;
+  const pool = items(); let t; do { t = rnd(pool); } while (t === lastTarget); lastTarget = t;
+  const piece = k => `<span class="pc" style="--r:${k >> 1};--c:${k & 1}"><span>${t.e}</span></span>`;
+  $$(".panel").forEach(p => {
+    const n = +p.dataset.p; setStars(n);
+    const head = p.querySelector(".head"), box = p.querySelector(".choices");
+    head.innerHTML = `<div class="pzb"><div class="ghost">${t.e}</div>` +
+      [0, 1, 2, 3].map(k => `<div class="slot" data-k="${k}" style="--r:${k >> 1};--c:${k & 1}"></div>`).join("") + `</div>`;
+    box.className = "choices pztray"; box.innerHTML = "";
+    const order = shuffle([0, 1, 2, 3]); let step = 0;                 // ordre dans lequel les cases sont demandées
+    const slot = k => head.querySelector(`.slot[data-k="${k}"]`);
+    slot(order[0]).classList.add("now");
+    shuffle([0, 1, 2, 3]).forEach(k => {
+      const b = document.createElement("button"); b.className = "tile"; b.innerHTML = piece(k);
+      b.onclick = () => {
+        if (locked || b.classList.contains("used")) return;
+        if (k !== order[step]) {                                        // mauvais morceau
+          beep([220, 160], 0.18, "square"); b.classList.add("shake"); setTimeout(() => b.classList.remove("shake"), 450);
+          return;
+        }
+        const s = slot(k); s.classList.remove("now"); s.innerHTML = piece(k);
+        b.classList.add("used"); beep([660, 880], 0.09); step++;
+        if (step < 4) { slot(order[step]).classList.add("now"); return; }
+        // puzzle terminé
+        const id = gameId; const later = (f, ms) => setTimeout(() => { if (id === gameId) f(); }, ms);
+        locked = true; head.querySelector(".pzb").classList.add("done"); beep([523, 659, 784, 1047]); confetti(12);
+        scores[n - 1]++; setStars(n);
+        say(["name_" + cat + "_" + pool.indexOf(t), "bravo" + Math.floor(Math.random() * 3)]);
+        if (scores[n - 1] >= goal) later(() => win(n), 3000); else later(puzzleRound, 3600);
+      };
+      box.appendChild(b);
+    });
+  });
+  lastKey = "puzzle"; say(lastKey);
 }
 
 function win(n) {

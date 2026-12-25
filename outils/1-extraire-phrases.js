@@ -46,11 +46,16 @@ for (const langue of ["ar", "fr", "en"]) {
   DATA.colors.forEach((c, i) => ajouter(`b_colors_${i}`, t.balloon.replace("{x}", c[langue])));   // "Éclate le ballon rouge !"
   DATA.numbers.forEach((n, i) => ajouter(`n_${i}`, n[langue]));                                    // "un", "deux"… (dit après avoir compté)
 
+  ajouter("puzzle", t.puzzle);   // "Complète le puzzle"
+  // Le nom dit à voix haute quand l'enfant a trouvé : "C'est l'éléphant !"
+  for (const jeu of ["animals", "transport", "fruits"])
+    DATA[jeu].forEach((element, i) => ajouter(`name_${jeu}_${i}`, t.name.replace("{x}", element[langue])));
+
   // Nom de chaque jeu : cat_colors, cat_animals…
   for (const jeu in t.cats) ajouter("cat_" + jeu, t.cats[jeu]);
 
   // Une question par élément : q_colors_0 = "Où est la couleur rouge ?", etc.
-  for (const jeu of ["colors", "animals", "transport", "shapes", "numbers", "fruits", "body"]) {
+  for (const jeu of ["colors", "animals", "transport", "shapes", "numbers", "fruits"]) {
     const modele = t.q[jeu] || t.q.def;            // ex. "Où est {x} ?"
     DATA[jeu].forEach((element, i) => ajouter(`q_${jeu}_${i}`, modele.replace("{x}", element[langue])));
   }
